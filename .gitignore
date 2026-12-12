@@ -1,0 +1,42 @@
+# Maven and generated Java output
+target/
+dist/
+*.class
+*.jar
+*.war
+*.ear
+
+# Private local configuration (keep shareable templates)
+db.properties
+db-*.properties
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Local tools, database data, and generated assistant hooks
+/.tools/
+/downloads/
+/.github/modernize/
+/.agents/
+/.codex/
+/.aws/
+
+# IDE and editor metadata
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+*.swp
+*.swo
+*~
+
+# Logs, temporary files, and OS metadata
+*.log
+*.tmp
+*.pid
+.DS_Store
+Thumbs.db
+Desktop.ini

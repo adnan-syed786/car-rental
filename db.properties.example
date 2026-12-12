@@ -1,0 +1,5 @@
+db.url=jdbc:mysql://127.0.0.1:3306/car_rental_db?sslMode=REQUIRED&connectionTimeZone=Asia/Kolkata
+db.user=car_rental
+db.password=replace-with-your-password
+# Admin mode is disabled when the password is blank. Use at least 12 characters.
+admin.password=replace-with-a-long-admin-password
